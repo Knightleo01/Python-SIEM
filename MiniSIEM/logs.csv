@@ -1,0 +1,7 @@
+timestamp,user,ip,event
+2026-05-31 10:00:00,admin,10.0.0.1,login_failed
+2026-05-31 10:00:10,admin,10.0.0.1,login_failed
+2026-05-31 10:00:20,admin,10.0.0.1,login_failed
+2026-05-31 10:00:30,admin,10.0.0.1,login_failed
+2026-05-31 10:00:40,admin,10.0.0.1,login_failed
+2026-05-31 10:01:00,user1,10.0.0.2,login_success

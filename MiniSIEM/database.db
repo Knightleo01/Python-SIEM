@@ -1,0 +1,6 @@
+CREATE TABLE alerts (
+    id INTEGER PRIMARY KEY,
+    tipo TEXT,
+    usuario TEXT,
+    descricao TEXT
+);

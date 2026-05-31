@@ -1,0 +1,6 @@
+return render_template(
+    "dashboard.html",
+    alerts=alerts,
+    summary=summary,
+    graph_html=graph_html
+)

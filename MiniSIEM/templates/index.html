@@ -1,0 +1,15 @@
+<h1>Mini SIEM</h1>
+
+<table>
+<tr>
+<th>Tipo</th>
+<th>Usuário</th>
+</tr>
+
+{% for alert in alerts %}
+<tr>
+<td>{{ alert.type }}</td>
+<td>{{ alert.user }}</td>
+</tr>
+{% endfor %}
+</table>

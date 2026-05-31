@@ -85,7 +85,7 @@ MiniSIEM/
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/minisiem.git
+git clone https://github.com/Knightleo01/minisiem.git
 
 cd minisiem
 ```
